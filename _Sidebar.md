@@ -10,3 +10,4 @@
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject)
 ## Component Classes
 ### [LuaBuiltInComponent](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInComponent)
+### [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer)
