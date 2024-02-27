@@ -3,7 +3,7 @@ This library lets you access core game functions and run custom code every tick.
 
 ## Fields
 
-### float DeltaTime
+### number DeltaTime
 Returns the time elapsed since the last frame was rendered, in seconds. This can be used to make movements frame independent.
 
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) OnAlwaysUpdate
