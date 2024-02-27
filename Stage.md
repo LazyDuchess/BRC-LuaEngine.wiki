@@ -1,11 +1,13 @@
 # Stage
 Represents a Stage.
 
-## string DisplayName
+## Fields
+
+### string DisplayName
 Returns the localized display name for the Stage.
 
-## int ID
+### int ID
 Returns the ID for the Stage.
 
-## string InternalName
+### string InternalName
 Returns the internal name for the Stage.
