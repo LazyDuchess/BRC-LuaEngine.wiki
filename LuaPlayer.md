@@ -27,3 +27,9 @@ Maximum boost charge this player can have.
 
 ### AddBoostCharge( number amount )
 Gives the player boost charge.
+
+### SetRotation( number forwardX, number forwardY, number forwardZ )
+Sets the player rotation to face towards this vector smoothly.
+
+### SetRotationHard( number forwardX, number forwardY, number forwardZ )
+Sets the player rotation to face towards this vector instantaneously.
