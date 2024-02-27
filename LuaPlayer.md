@@ -3,6 +3,15 @@ Represents a Player.
 
 ## Fields
 
+### bool IsTooBusyForSuddenCutscenes
+
+### bool IsBusyWithSequence
+
+### bool IsDead
+
+### bool IsAI
+Whether this is a computer controlled/non-local player.
+
 ### number BoostCharge
 Current boost charge this player has.
 
