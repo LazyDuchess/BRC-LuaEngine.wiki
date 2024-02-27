@@ -1,4 +1,4 @@
-# Stage
+# LuaStage
 Represents a Stage.
 
 ## Fields
