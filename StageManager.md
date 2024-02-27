@@ -11,3 +11,8 @@ Called on Stage initialization. No arguments passed.
 
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) OnStagePostInitialization
 Called after the current Stage is done initializing. No arguments passed.
+
+## Methods
+
+### ExitCurrentStage( number targetStageID, number previousStageID )
+Teleports you to a different Stage. If `previousStageID` isn't -1, you will spawn at the transition from this Stage to the new one, if there is one.
