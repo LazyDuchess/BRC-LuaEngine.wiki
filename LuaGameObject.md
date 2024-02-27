@@ -34,3 +34,6 @@ Rotates the GameObject around an axis.
 
 ### number[3] GetForward()
 Returns the forward vector of the GameObject.
+
+### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) Instantiate()
+Clones the GameObject.
