@@ -3,11 +3,11 @@ This library lets you interact with the game's stage system.
 
 ## Fields
 
-### [Stage](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Stage) CurrentStage
+### [LuaStage](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaStage) CurrentStage
 Returns the currently loaded Stage.
 
-### [EventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Stage) OnStageInitialized
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) OnStageInitialized
 Called on Stage initialization. No arguments passed.
 
-### [EventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Stage) OnStagePostInitialization
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) OnStagePostInitialization
 Called after the current Stage is done initializing. No arguments passed.
