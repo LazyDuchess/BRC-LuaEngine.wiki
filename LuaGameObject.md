@@ -31,3 +31,6 @@ Sets the euler angles of this GameObject.
 
 ### Rotate( number xAxis, number yAxis, number zAxis, number angle )
 Rotates the GameObject around an axis.
+
+### number[3] GetForward()
+Returns the forward vector of the GameObject.
