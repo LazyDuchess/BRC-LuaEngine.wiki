@@ -1,5 +1,6 @@
 [Home](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Home)
 ## Libraries
+### [Core](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Core)
 ### [StageManager](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/StageManager)
 ## Classes
 ### [LuaStage](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaStage)
