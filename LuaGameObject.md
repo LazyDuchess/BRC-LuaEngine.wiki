@@ -38,5 +38,5 @@ Returns the forward vector of the GameObject.
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) Instantiate()
 Clones the GameObject.
 
-### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) Destroy()
+### Destroy()
 Destroys the GameObject.
