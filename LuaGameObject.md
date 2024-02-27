@@ -11,3 +11,11 @@ Called when the GameObject is destroyed. Arguments: ( LuaGameObject destroyedObj
 
 ### string Name
 Name of the GameOBject.
+
+## Methods
+
+### number[3] GetPosition()
+Returns the XYZ position of this GameObject.
+
+### SetPosition( number x, number y, number z )
+Sets the XYZ position of this GameObject.
