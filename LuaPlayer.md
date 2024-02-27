@@ -6,7 +6,7 @@ Represents a Player.
 ### string AbilityName
 Returns the Type name of the current ability, if any, otherwise returns `nil`.
 
-Some possible values are `GrindAbility`, `AirTrickAbility`, `DanceAbility`, etc.
+Some possible values are `"GrindAbility"`, `"AirTrickAbility"`, `"DanceAbility"`, etc. Some mods, such as WallPlant, add their own Abilities.
 
 ### bool IsTooBusyForSuddenCutscenes
 
