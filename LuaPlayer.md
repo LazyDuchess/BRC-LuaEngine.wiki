@@ -3,6 +3,11 @@ Represents a Player.
 
 ## Fields
 
+### string AbilityName
+Returns the Type name of the current ability, if any, otherwise returns `nil`.
+
+Some possible values are `GrindAbility`, `AirTrickAbility`, `DanceAbility`, etc.
+
 ### bool IsTooBusyForSuddenCutscenes
 
 ### bool IsBusyWithSequence
