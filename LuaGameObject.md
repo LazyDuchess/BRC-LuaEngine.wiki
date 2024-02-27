@@ -3,6 +3,12 @@ This class represents a Unity GameObject.
 
 ## Fields
 
+### bool ActiveInHierarchy
+Returns if the object is active in the hierarchy. For example, the object's Active might be set to True but they might still be inactive because of a parent object being inactive.
+
+### bool Active
+Whether the object is active and visible.
+
 ### number InstanceID
 Returns the unique ID of this GameObject.
 
