@@ -1,4 +1,4 @@
-# EventHandler
+# LuaEventHandler
 This class is used to call back to Lua functions internally.
 
 ## Methods
