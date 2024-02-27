@@ -10,7 +10,7 @@ Returns the unique ID of this GameObject.
 Called when the GameObject is destroyed. Arguments: ( LuaGameObject destroyedObject )
 
 ### string Name
-Name of the GameOBject.
+Name of the GameObject.
 
 ## Methods
 
