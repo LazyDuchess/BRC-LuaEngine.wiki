@@ -33,4 +33,4 @@ Returns a Vector3 pointing backwards (0, 0, -1)
 ## Methods
 
 ### static Vector3 Vector3.New( number x, number y, number z )
-Constructs a new Vector3.
+Constructs a new Vector3 with the given components.
