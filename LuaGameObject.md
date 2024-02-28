@@ -41,7 +41,7 @@ Adds to the XYZ position of this GameObject.
 ### number[3] GetEulerAngles()
 Returns the euler angles of this GameObject.
 
-### SetEulerAngles( number pitch, number yaw, number roll )
+### SetEulerAngles( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) eulerAngles )
 Sets the euler angles of this GameObject.
 
 ### Rotate( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) axis, number angle )
