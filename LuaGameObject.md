@@ -55,3 +55,6 @@ Clones the GameObject.
 
 ### Destroy()
 Destroys the GameObject.
+
+### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) AddScriptBehavior( string luaBehaviorFilename )
+Attaches a Lua script to this GameObject by its filename (Just the filename, not the full path, `.lua` extension included) and immediately executes it.
