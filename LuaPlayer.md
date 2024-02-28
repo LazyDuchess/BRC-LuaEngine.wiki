@@ -3,6 +3,15 @@ Represents a Player.
 
 ## Fields
 
+### number NormalizedHP
+Returns the player's normalized health.
+
+### number MaxHP
+Player's max health.
+
+### number HP
+Player's health.
+
 ### string AbilityName
 Returns the Type name of the current ability, if any, otherwise returns `nil`.
 
@@ -33,3 +42,15 @@ Sets the player rotation to face towards this vector smoothly.
 
 ### SetRotationHard( number forwardX, number forwardY, number forwardZ )
 Sets the player rotation to face towards this vector instantaneously.
+
+### GetHit( number damage, number dirX, number dirY, number dirZ, string knockBackType )
+Knocks the player, optionally causing damage.
+
+`dirX, dirY, dirZ` is the normalized vector where the damage is coming from.
+
+Possible values for knockBackType are as follows:
+* "Stationary"
+* "Far"
+* "Big"
+* "ShieldBash"
+* "Fall"
