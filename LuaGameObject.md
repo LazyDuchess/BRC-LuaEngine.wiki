@@ -44,10 +44,10 @@ Returns the euler angles of this GameObject.
 ### SetEulerAngles( number pitch, number yaw, number roll )
 Sets the euler angles of this GameObject.
 
-### Rotate( number xAxis, number yAxis, number zAxis, number angle )
+### Rotate( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) axis, number angle )
 Rotates the GameObject around an axis.
 
-### number[3] GetForward()
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) GetForward()
 Returns the forward vector of the GameObject.
 
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) Instantiate()
