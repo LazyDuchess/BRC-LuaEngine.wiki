@@ -1,5 +1,5 @@
 # Vector3
-Represents a 3D vector. Defined in `lua/autorun/Vector3.lua`
+Represents a 3D vector. Defined in `lua/autorun/luaengine.Vector3.lua`
 
 ## Fields
 
@@ -34,3 +34,9 @@ Returns a Vector3 pointing backwards (0, 0, -1)
 
 ### static Vector3 Vector3.New( number x, number y, number z )
 Constructs a new Vector3 with the given components.
+
+### static Vector3 Vector3.Multiply( Vector3 vec, number scalar )
+Multiplies a Vector3 by the given number and returns the result.
+
+### static Vector3 Vector3.Add( Vector3 v1, Vector3 v2 )
+Adds two Vector3's together and returns the result.
