@@ -3,11 +3,11 @@ Represents a Stage.
 
 ## Fields
 
-### string DisplayName
+### string LuaStage.DisplayName
 Returns the localized display name for the Stage.
 
-### number ID
+### number LuaStage.ID
 Returns the ID for the Stage.
 
-### string InternalName
+### string LuaStage.InternalName
 Returns the internal name for the Stage.
