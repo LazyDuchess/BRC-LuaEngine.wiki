@@ -29,13 +29,13 @@ Name of the GameObject.
 
 ## Methods
 
-### number[3] GetPosition()
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) GetPosition()
 Returns the XYZ position of this GameObject.
 
-### SetPosition( number x, number y, number z )
+### SetPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) position )
 Sets the XYZ position of this GameObject.
 
-### AddPosition( number x, number y, number z )
+### AddPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) offset )
 Adds to the XYZ position of this GameObject.
 
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) GetEulerAngles()
