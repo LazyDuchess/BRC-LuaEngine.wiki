@@ -54,3 +54,4 @@ Possible values for knockBackType are as follows:
 * "Big"
 * "ShieldBash"
 * "Fall"
+* "None"
