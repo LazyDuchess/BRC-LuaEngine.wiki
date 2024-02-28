@@ -1,5 +1,5 @@
 # Vector3
-Represents a 3D vector. Defined in `lua/autorun/Vector3.lua`.
+Represents a 3D vector. Defined in `lua/autorun/Vector3.lua`
 
 ## Fields
 
