@@ -32,6 +32,9 @@ Name of the GameObject.
 
 ## Methods
 
+### LuaGameObject LuaGameObject.FindRecursive( string name )
+Searches through this object's hierarchy to find a child by its name.
+
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetPosition()
 Returns the XYZ position of this GameObject.
 
