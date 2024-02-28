@@ -38,7 +38,7 @@ Sets the XYZ position of this GameObject.
 ### AddPosition( number x, number y, number z )
 Adds to the XYZ position of this GameObject.
 
-### number[3] GetEulerAngles()
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) GetEulerAngles()
 Returns the euler angles of this GameObject.
 
 ### SetEulerAngles( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) eulerAngles )
