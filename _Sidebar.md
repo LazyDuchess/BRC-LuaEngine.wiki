@@ -4,6 +4,7 @@
 ### [Core](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Core)
 ### [StageManager](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/StageManager)
 ### [WorldHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/WorldHandler)
+### [UI](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/UI)
 ## Classes
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler)
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject)
