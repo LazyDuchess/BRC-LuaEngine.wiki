@@ -23,5 +23,5 @@ Returns the internal name for the given Stage ID.
 ### string StageManager.GetLocalizedNameForStageID( number stageID )
 Returns the localized display name for the given Stage ID.
 
-### int GetStageIDForInternalName( string stageInternalName )
+### number GetStageIDForInternalName( string stageInternalName )
 Returns the Stage ID for a stage's internal name.
