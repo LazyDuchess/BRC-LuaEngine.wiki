@@ -18,6 +18,15 @@ Returns the unique ID of this GameObject.
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnDestroyed
 Called when the GameObject is destroyed. No arguments are passed.
 
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnTriggerEnter
+Called when something enters the trigger. A [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) is passed as the first and only argument.
+
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnTriggerStay
+Called when something stays in the trigger. A [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) is passed as the first and only argument.
+
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnTriggerExit
+Called when something exits the trigger. A [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) is passed as the first and only argument.
+
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnPlayerTriggerEnter
 Called when a Player enters the trigger. A [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer) is passed as the first and only argument.
 
