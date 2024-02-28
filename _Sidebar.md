@@ -12,3 +12,5 @@
 ### [LuaBuiltInComponent](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInComponent)
 ### [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer)
 ### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior)
+## Tables
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3)
