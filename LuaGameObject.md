@@ -3,6 +3,9 @@ This class represents a Unity GameObject.
 
 ## Fields
 
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.Velocity
+Velocity of the object if it has a rigidbody.
+
 ### bool LuaGameObject.ActiveInHierarchy
 Returns if the object is active in the hierarchy. For example, the object's Active might be set to True but they might still be inactive because of a parent object being inactive.
 
