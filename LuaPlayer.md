@@ -37,16 +37,16 @@ Maximum boost charge this player can have.
 ### AddBoostCharge( number amount )
 Gives the player boost charge.
 
-### SetRotation( number forwardX, number forwardY, number forwardZ )
+### SetRotation( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) forward )
 Sets the player rotation to face towards this vector smoothly.
 
-### SetRotationHard( number forwardX, number forwardY, number forwardZ )
+### SetRotationHard( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) forward )
 Sets the player rotation to face towards this vector instantaneously.
 
-### GetHit( number damage, number dirX, number dirY, number dirZ, string knockBackType )
+### GetHit( number damage, [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) damageDirection, string knockBackType )
 Knocks the player, optionally causing damage.
 
-`dirX, dirY, dirZ` is the normalized vector where the damage is coming from.
+`damageDirection` is the normalized vector where the damage is coming from.
 
 Possible values for knockBackType are as follows:
 * "Stationary"
