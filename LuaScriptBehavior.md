@@ -1,4 +1,4 @@
-# LuaScriptBehavior - Inherits from [LuaBuiltInComponent](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInComponent)
+# LuaScriptBehavior - Inherits from [LuaBuiltInBehaviour](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInBehaviour)
 Represents a Lua Script component attached to a GameObject.
 
 ## Fields
