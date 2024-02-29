@@ -7,4 +7,4 @@ This library lets you interact with the Unity Engine.
 Returns an array of all loaded GameObjects. Optionally also includes inactive objects.
 
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) Engine.FindGameObjectByName( string name )
-Finds a GameObject by its name.
+Finds a GameObject by its name. Does not include inactive objects.
