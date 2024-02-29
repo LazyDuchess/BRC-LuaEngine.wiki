@@ -45,3 +45,5 @@ The contents of your zip archive should now look like this:
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/49bb8e45-4456-417a-8b1f-faf180b29aa1)
 
 Now simply move this .luamod file anywhere inside your BepInEx plugins folder and it should work in-game!
+
+To see what other kinds of scripts you can create, check out the [Script Types](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Script-Types) page.
