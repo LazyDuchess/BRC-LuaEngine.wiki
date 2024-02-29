@@ -3,6 +3,12 @@ Represents a Player.
 
 ## Fields
 
+### number LuaPlayer.MoveStyleEquipped
+Returns the player's equipped MoveStyle, even if they're on foot.
+
+### number LuaPlayer.MoveStyle
+Returns the current MoveStyle.
+
 ### number LuaPlayer.NormalizedHP
 Returns the player's normalized health.
 
