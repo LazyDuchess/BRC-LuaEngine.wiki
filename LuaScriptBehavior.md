@@ -6,7 +6,7 @@ Represents a Lua Script component attached to a GameObject.
 ### string LuaScriptBehavior.ScriptName
 Returns the Lua script filename, including the `.lua` extension. Not the full path - just the filename.
 
-### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnDestroyed
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnDestroy
 Called when the Component is destroyed. No arguments are passed.
 
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaGameObject.OnTriggerEnter
