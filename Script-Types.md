@@ -26,7 +26,7 @@ StageManager.OnStagePostInitialization.Add(OnStagePostInitialization)
 ## Behavior Scripts
 Behavior scripts are located at `(Plugin folder)/lua/behavior` and any subdirectories.
 
-Behavior scripts **MUST** have unique filenames, as [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components refer to them by their filename. A good way to achieve this is by prefixing your script names with your username and/or plugin name, e.g. `lazyduchess.luaengine.Billboard.lua`
+Behavior scripts **MUST** have unique filenames, as [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components refer to them by their filename. A good way to achieve this is by prefixing your script names with your username and/or plugin name, e.g. `luaengine.Billboard.lua`
 
 These scripts run on initialization in [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components that point to them.
 
