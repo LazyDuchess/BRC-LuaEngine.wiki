@@ -1,5 +1,5 @@
 # Script Types
-There are different types of Lua Scripts, depending on what directory they're placed at.
+There are different types of Lua Scripts, depending on what directory inside the .luamod file they're inside.
 
 ## Autorun Scripts
 Autorun scripts are located at `(.luamod file)/autorun` and any subdirectories.
