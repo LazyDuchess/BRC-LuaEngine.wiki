@@ -29,11 +29,17 @@ Creates a new GameObject with the given name.
 ### LuaGameObject LuaGameObject.FindRecursive( string name )
 Searches through this object's hierarchy to find a child by its name.
 
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetLocalPosition()
+Returns the local position of this GameObject.
+
+### LuaGameObject.SetLocalPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) position )
+Sets the local position of this GameObject.
+
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetPosition()
-Returns the XYZ position of this GameObject.
+Returns the position of this GameObject.
 
 ### LuaGameObject.SetPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) position )
-Sets the XYZ position of this GameObject.
+Sets the position of this GameObject.
 
 ### LuaGameObject.AddPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) offset )
 Adds to the XYZ position of this GameObject.
