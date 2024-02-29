@@ -38,6 +38,12 @@ Sets the XYZ position of this GameObject.
 ### LuaGameObject.AddPosition( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) offset )
 Adds to the XYZ position of this GameObject.
 
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetLocalEulerAngles()
+Returns the local euler angles of this GameObject.
+
+### LuaGameObject.SetLocalEulerAngles( [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) eulerAngles )
+Sets the local euler angles of this GameObject.
+
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetEulerAngles()
 Returns the euler angles of this GameObject.
 
