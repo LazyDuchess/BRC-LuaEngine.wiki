@@ -1,5 +1,5 @@
 # MoveStyles
-This library holds the `number` for each MoveStyle. Defined in `lua/autorun/luaengine.MoveStyles.lua`
+This library holds the `number` for each MoveStyle. Defined in `luaengine.luamod/autorun/luaengine.MoveStyles.lua`
 
 ## Fields
 
