@@ -2,7 +2,7 @@
 There are different types of Lua Scripts, depending on what directory they're placed at.
 
 ## Autorun Scripts
-Autorun scripts are located at `(Plugin folder)/lua/autorun` and any subdirectories.
+Autorun scripts are located at `(.luamod file)/autorun` and any subdirectories.
 
 These scripts run as soon as possible, when the game starts.
 
@@ -24,7 +24,7 @@ StageManager.OnStagePostInitialization.Add(OnStagePostInitialization)
 ```
 
 ## Behavior Scripts
-Behavior scripts are located at `(Plugin folder)/lua/behavior` and any subdirectories.
+Behavior scripts are located at `(.luamod file)/behavior` and any subdirectories.
 
 Behavior scripts **MUST** have unique filenames, as [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components refer to them by their filename. A good way to achieve this is by prefixing your script names with your username and/or plugin name, e.g. `luaengine.Billboard.lua`
 
