@@ -76,3 +76,6 @@ Attaches a Lua script to this GameObject by its filename (Just the filename, not
 
 ### [LuaBuiltInComponent](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInComponent) LuaGameObject.GetLuaComponent( string componentName )
 Retrieves a component from the GameObject by the component Lua class name. eg. LuaPlayer, LuaScriptBehavior, etc.
+
+### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) LuaGameObject.GetScriptBehavior( string luaBehaviorFilename )
+Retrieves a Lua script from the GameObject by the lua script filename. Just the filename, excluding the path but including the `.lua` extension.
