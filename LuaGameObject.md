@@ -3,6 +3,9 @@ This class represents a Unity GameObject.
 
 ## Fields
 
+### LuaGameObject LuaGameObject.Parent
+Parent of this GameObject.
+
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.Velocity
 Velocity of the object if it has a rigidbody.
 
