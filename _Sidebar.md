@@ -1,5 +1,6 @@
 [Home](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Home)
 ## General
+### [Getting Started](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Getting-Started)
 ### [Script Types](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Script-Types)
 ## Libraries
 ### [Engine](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Engine)
