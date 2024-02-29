@@ -3,17 +3,17 @@ This library holds the `number` for each MoveStyle. Defined in `lua/autorun/luae
 
 ## Fields
 
-### number OnFoot
+### number MoveStyles.OnFoot
 Returns 0.
 
-### number BMX
+### number MoveStyles.BMX
 Returns 1.
 
-### number Skateboard
+### number MoveStyles.Skateboard
 Returns 2.
 
-### number Inline
+### number MoveStyles.Inline
 Returns 3.
 
-### number SpecialSkateboard
+### number MoveStyles.SpecialSkateboard
 Returns 4.
