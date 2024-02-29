@@ -55,3 +55,11 @@ Possible values for knockBackType are as follows:
 * "ShieldBash"
 * "Fall"
 * "None"
+
+### LuaPlayer.SetCurrentMoveStyleEquipped( number moveStyle )
+Changes the player's currently equipped MoveStyle.
+
+See [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles) to retrieve the number for each MoveStyle.
+
+### LuaPlayer.SwitchToEquippedMoveStyle( bool set, bool doAirTrick, bool doEffect )
+Equips/Unequips the player's MoveStyle.
