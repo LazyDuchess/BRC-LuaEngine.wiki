@@ -26,8 +26,11 @@ Name of the GameObject.
 ### static LuaGameObject LuaGameObject.New( string name )
 Creates a new GameObject with the given name.
 
+### LuaGameObject LuaGameObject.Find( string name )
+Finds a direct child of this object by name. Inactive objects included.
+
 ### LuaGameObject LuaGameObject.FindRecursive( string name )
-Searches through this object's hierarchy to find a child by its name.
+Searches through this object's hierarchy to find a child by its name. Inactive objects included.
 
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaGameObject.GetLocalPosition()
 Returns the local position of this GameObject.
