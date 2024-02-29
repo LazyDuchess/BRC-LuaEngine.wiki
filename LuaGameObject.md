@@ -20,6 +20,9 @@ Name of the GameObject.
 
 ## Methods
 
+### static LuaGameObject LuaGameObject.New( string name )
+Creates a new GameObject with the given name.
+
 ### LuaGameObject LuaGameObject.FindRecursive( string name )
 Searches through this object's hierarchy to find a child by its name.
 
