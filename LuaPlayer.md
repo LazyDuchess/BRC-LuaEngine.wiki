@@ -1,4 +1,4 @@
-# LuaPlayer - Inherits from [LuaBuiltInComponent](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInComponent)
+# LuaPlayer - Inherits from [LuaBuiltInBehaviour](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInBehaviour)
 Represents a Player.
 
 ## Fields
