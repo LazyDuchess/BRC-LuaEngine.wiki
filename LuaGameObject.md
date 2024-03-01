@@ -80,14 +80,14 @@ Retrieves a component from the GameObject by the component Lua class name. eg. `
 ### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) LuaGameObject.GetScriptBehavior( string luaBehaviorFilename )
 Retrieves a Lua script from the GameObject by the Lua script filename. Just the filename, excluding the path but including the `.lua` extension.
 
-### [LuaScriptStringValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptStringValue) GetStringValue( string name )
+### [LuaScriptStringValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptStringValue) LuaGameObject.GetStringValue( string name )
 Retrieves a ScriptStringValue component from this GameObject, by its Name.
 
-### [LuaScriptNumberValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptNumberValue) GetNumberValue( string name )
+### [LuaScriptNumberValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptNumberValue) LuaGameObject.GetNumberValue( string name )
 Retrieves a ScriptNumberValue component from this GameObject, by its Name.
 
-### SetStringValue( string name, string value )
+### LuaGameObject.SetStringValue( string name, string value )
 Sets the value of a ScriptStringValue for this GameObject. If this GameObject does not have this value already it will create it.
 
-### SetNumberValue( string name, number value )
+### LuaGameObject.SetNumberValue( string name, number value )
 Sets the value of a ScriptNumberValue for this GameObject. If this GameObject does not have this value already it will create it.
