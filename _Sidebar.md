@@ -17,6 +17,7 @@
 ### [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer)
 ### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior)
 ### [LuaAnimator](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaAnimator)
+### [LuaAudioSource](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaAudioSource)
 ## Lua-Defined Libraries
 ### [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles)
 ### [MixerGroups](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MixerGroups)
