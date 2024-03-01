@@ -77,7 +77,7 @@ You can now attach Lua Behavior scripts to objects and give them values that can
 
 ### Support for packaging Lua scripts and Maps together is still a work in progress!
 
-For Lua scripts bundled with custom maps, you should put your scripts in a `lua` subdirectory inside of your Map directory in your MapStation project, like so:
+For Lua scripts bundled with custom maps, you should put your scripts in a `lua` subdirectory inside of your Map directory in your MapStation project, following the normal `lua/autorun` and `lua/behavior` structure, like so:
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/65f892fc-3368-4a68-a7fb-fff48225d146)
 
