@@ -41,7 +41,7 @@ Click `Add` and the package should install successfully!
 
 ## Offline Installation
 
-Head to the Releases section of this repository and downloaded the `com.lazyduchess.luaengine.zip` file from the latest Release:
+Head to the Releases section of this repository and download the `com.lazyduchess.luaengine.zip` file from the latest Release:
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/698ac0bb-7284-4ca0-921a-b16a9f555936)
 
