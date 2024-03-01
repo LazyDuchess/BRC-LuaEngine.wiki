@@ -35,4 +35,13 @@ Click `Add` and the package should install successfully!
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/021caef6-0c45-4490-b31d-4f9e573a8270)
 
+## Now what?
+
+You now have a few new Lua-related components you can add to any GameObject in your map:
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/f7949b2b-7001-4cec-b922-3abc73494d5f)
+
+You can now attach Lua scripts to objects and give them values that can be read back or set from any Lua script:
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/14bc0f3d-82d7-4114-af23-54866c9bd6ca)
 
