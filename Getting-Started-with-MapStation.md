@@ -8,6 +8,8 @@ Make sure your MapStation packages are up-to-date, 0.12.2 is the latest version 
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/49e641b5-9101-424d-b0e5-aa88bbeba774)
 
+Now, choose if you want to install the LuaEngine package from Git (Online) or offline:
+
 ## Git installation (Recommended)
 
 If you don't have Git installed already, you can open a Powershell window then paste and run the following command:
@@ -18,7 +20,7 @@ winget install -e --id Git.Git
 
 This will install Git from Winget.
 
-Once that's done, click the Plus sign at the top left of the window then `Add package from git URL`
+Once that's done, click the Plus sign at the top left of the Package Manager window then `Add package from git URL`
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/abde1c9a-7662-46bc-9265-d2a9e1cf9b1c)
 
@@ -34,6 +36,30 @@ https://github.com/LazyDuchess/BRC-LuaEngine.git?path=/LuaEngine.Editor/Packages
 Click `Add` and the package should install successfully!
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/021caef6-0c45-4490-b31d-4f9e573a8270)
+
+***
+
+## Offline Installation
+
+Head to the Releases section of this repository and downloaded the latest `com.lazyduchess.luaengine.zip` file:
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/698ac0bb-7284-4ca0-921a-b16a9f555936)
+
+Extract this zip file somewhere you can find it later, in its own folder.
+
+Click the Plus sign at the top left of the Package Manager window then `Add package from disk`
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/abde1c9a-7662-46bc-9265-d2a9e1cf9b1c)
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/3b68e649-293b-40e6-aa98-a41cab377e79)
+
+In this new window, navigate to the `package.json` file you extracted previously from the `com.lazyduchess.luaengine.zip` and click Open.
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/3fde3789-5431-4b25-96a4-0090f11e579f)
+
+The package should now install!
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/ef3fb446-eb17-40e5-9668-4ea8fb439d4b)
 
 ***
 
