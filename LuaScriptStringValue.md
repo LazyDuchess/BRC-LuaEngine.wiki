@@ -3,5 +3,5 @@ Represents an arbitrary string value, can be set from Lua or directly in the Uni
 
 ## Fields
 
-### string LuaScriptValue.Value
+### string LuaScriptStringValue.Value
 Value.
