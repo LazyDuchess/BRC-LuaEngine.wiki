@@ -89,4 +89,4 @@ Lua scripts do not yet reload alongside the Map, so you do have to restart the g
 
 ## Further reading
 
-Check out the [MapStation: Creating a Hurt Trigger](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MapStation:-Creating-a-Hurt-Trigger) to learn how to create a custom behavior and attach it to a GameObject in your map.
+Check out the [MapStation: Creating a Hurt Trigger](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MapStation:-Creating-a-Hurt-Trigger) page to learn how to create a custom behavior and attach it to a GameObject in your map.
