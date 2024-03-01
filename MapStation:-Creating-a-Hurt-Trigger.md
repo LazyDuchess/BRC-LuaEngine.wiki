@@ -132,3 +132,7 @@ Walking into the sphere should now damage your player character!
 
 https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/35086158-99ff-44dc-9545-ec821b477bdd
 
+
+***
+
+Check out the libraries, classes, etc. We've used on the sidebar to the right of the Wiki to learn more.
