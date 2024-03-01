@@ -61,7 +61,7 @@ local damage = script.GameObject.GetNumberValue("doctorpolo.triggerhurt.Damage")
 
 This line grabs the Damage we declared earlier in the Unity Editor and stores it in the `damage` local variable.
 
-´script´ is a reference to the ´ScriptBehavior´ component our Lua script is attached to. In the Lua world, it's a [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior). All behavior scripts have this variable automatically.
+`script` is a reference to the `ScriptBehavior` component our Lua script is attached to. In the Lua world, it's a [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior). All behavior scripts are given this variable automatically.
 
 ***
 
@@ -86,7 +86,7 @@ player.GetHit( damage, player.GameObject.GetForward(), "Big")
 UI.StartScreenShake( "Medium", 0.2, false )
 ```
 
-Here, we hit the player, removing `damage` HP and knocking them backwards with the `Big` knockback animation. Then, we shake the screen with `Medium` intensity for 0.2 seconds.
+Here, we hit the player, removing `damage` HP and knocking them backwards with the `Big` knockback animation. Then, we shake the screen with `Medium` intensity for 0.2 seconds, using the (UI)[https://github.com/LazyDuchess/BRC-LuaEngine/wiki/UI] library.
 
 ***
 
@@ -102,7 +102,7 @@ Finally, we finish the function.
 script.OnPlayerTriggerEnter.Add(OnPlayerTriggerEnter)
 ```
 
-Here we actually attach the local function we declared earlier to our `script`'s `OnPlayerTriggerEnter` event, so our function will be called when a player enters our trigger.
+Here we actually attach the local function we declared earlier to our `script`'s `OnPlayerTriggerEnter` event, so our function will be called when a player enters our trigger. This event passes a (LuaPlayer)[https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer] parameter, which represents the player that touched the trigger.
 
 ***
 
