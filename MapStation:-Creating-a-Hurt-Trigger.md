@@ -126,4 +126,9 @@ Make sure you've given your Map a proper display name and everything and let's b
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/1e5788e4-6e9e-4d1e-8827-b5ee6125447a)
 
+***
+
+Walking into the sphere should now damage your player character!
+
+https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/35086158-99ff-44dc-9545-ec821b477bdd
 
