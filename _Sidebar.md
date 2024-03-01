@@ -4,6 +4,7 @@
 ### [Script Types](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Script-Types)
 ## MapStation
 ### [Getting Started with MapStation](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Getting-Started-with-MapStation)
+### [MapStation: Creating a Hurt Trigger](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MapStation:-Creating-a-Hurt-Trigger)
 ## Libraries
 ### [Engine](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Engine)
 ### [Core](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Core)
