@@ -16,6 +16,7 @@
 ### [LuaBuiltInBehaviour](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaBuiltInBehaviour)
 ### [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer)
 ### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior)
+### [LuaAnimator](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaAnimator)
 ## Lua-Defined Libraries
 ### [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles)
 ## Lua-Defined Classes
