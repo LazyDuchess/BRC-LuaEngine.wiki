@@ -116,6 +116,7 @@ Walking into the sphere should now damage your player character!
 
 https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/35086158-99ff-44dc-9545-ec821b477bdd
 
+Try playing around with the damage value in the inspector and see the changes take effect when reloading the map.
 
 ***
 
