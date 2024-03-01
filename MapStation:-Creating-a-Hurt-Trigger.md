@@ -25,9 +25,9 @@ The components on your Sphere should now look something like the following:
 
 Now, save your scene, and let's start writing the Lua code.
 
-As usual, create a new folder for your Lua files. Inside of that folder, create a `behavior` subdirectory. This is where Lua scripts that can be attached to objects go.
+Inside of your Map's `lua` folder create a `behavior` folder
 
-![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/d5473bf6-1f67-4b2f-9dcd-0f46c6d74b43)
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/ecc6ef6b-d6fa-44b4-b815-5da521fddd92)
 
 Inside of the `behavior` folder, create a new Lua file named `doctorpolo.triggerhurt.lua`. Write the following code:
 
@@ -104,23 +104,7 @@ Here we actually attach the local function we declared earlier to our `script`'s
 
 ***
 
-Now, let's create a `zip` file for our Lua scripts:
-
-![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/be2be679-98d2-48dd-8c9c-8628f02b2ac0)
-
-Let's rename it to `lua.luamod`, the file and its contents should look as follows:
-
-![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/2f0374cf-0844-4282-bb52-77d6683567c8)
-
-Back to the Unity project, we should now move our newly created `lua.luamod` file to our Map's folder so that it's automatically packaged for us when we publish to Thunderstore:
-
-![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/ae5301a8-6770-4a6a-867b-7ff2cf050791)
-
-Let's also copy it to our `BepInEx/plugins` folder (optionally in a subdirectory) so that the scripts load when we build the Map locally:
-
-![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/ef7b2e6f-e2ec-4afa-b3c0-945b13b01815)
-
-Make sure you've given your Map a proper display name and everything and let's build it!
+Back to the Unity project, make sure you've given your Map a proper display name and everything and let's build it!
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/a71e91d8-66ab-4fc7-bb36-e2d6cd8d8cd0)
 
