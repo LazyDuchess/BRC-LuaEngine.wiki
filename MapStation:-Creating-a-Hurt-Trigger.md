@@ -61,6 +61,8 @@ local damage = script.GameObject.GetNumberValue("doctorpolo.triggerhurt.Damage")
 
 This line grabs the Damage we declared earlier in the Unity Editor and stores it in the `damage` local variable.
 
+´script´ is a reference to the ´ScriptBehavior´ component our Lua script is attached to. In the Lua world, it's a [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior). All behavior scripts have this variable.
+
 ***
 
 ```lua
