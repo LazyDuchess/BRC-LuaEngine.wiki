@@ -102,7 +102,7 @@ Finally, we finish the function.
 script.OnPlayerTriggerEnter.Add(OnPlayerTriggerEnter)
 ```
 
-Here we actually attach the local function we declared earlier to our `script`'s `OnPlayerTriggerEnter` event, so our function will be called when a player enters our trigger. This event passes a (LuaPlayer)[https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer] parameter, which represents the player that touched the trigger.
+Here we actually attach the local function we declared earlier to our `script`'s `OnPlayerTriggerEnter` event, so our function will be called when a player enters our trigger. This event passes a [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer) parameter, which represents the player that touched the trigger.
 
 ***
 
