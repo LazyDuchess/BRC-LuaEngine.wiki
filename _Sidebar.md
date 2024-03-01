@@ -19,5 +19,6 @@
 ### [LuaAnimator](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaAnimator)
 ## Lua-Defined Libraries
 ### [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles)
+### [MixerGroups](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MixerGroups)
 ## Lua-Defined Classes
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3)
