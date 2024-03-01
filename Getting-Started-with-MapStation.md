@@ -45,3 +45,16 @@ You can now attach Lua Behavior scripts to objects and give them values that can
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/14bc0f3d-82d7-4114-af23-54866c9bd6ca)
 
+## Shipping Lua Scripts with custom maps
+
+### Support for packaging Lua scripts and Maps together is still a work in progress!
+
+For Lua scripts bundled with custom maps, you should put your scripts in a `lua.luamod` file inside your Map folder in your MapStation project, like so:
+
+![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/11884ff4-b38d-49ea-99ff-32fb6a2ad68c)
+
+This will make it so that when you build a Thunderstore package via `BRC MapStation -> Package for Thunderstore` the resulting package will automatically bundle your Lua scripts and add a dependency to the LuaEngine mod.
+
+However, when building maps locally for testing purposes the `lua.luamod` file has to be manually copied into your `BepInEx/plugins` folder for the scripts to work in-game, as this process does not copy the Lua scripts to the game. You can put it in any subdirectory. Remember to update this file everytime you edit your scripts.
+
+Lua scripts do not yet reload alongside the Map, so you do have to restart the game to see your changes.
