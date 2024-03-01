@@ -35,7 +35,9 @@ Click `Add` and the package should install successfully!
 
 ![image](https://github.com/LazyDuchess/BRC-LuaEngine/assets/42678262/021caef6-0c45-4490-b31d-4f9e573a8270)
 
-## Now what?
+***
+
+## The packages are done installing, now what?
 
 You now have a few new Lua-related components you can add to any GameObject in your map:
 
@@ -58,3 +60,7 @@ This will make it so that when you build a Thunderstore package via `BRC MapStat
 However, when building maps locally for testing purposes the `lua.luamod` file has to be manually copied into your `BepInEx/plugins` folder for the scripts to work in-game, as this process does not copy the Lua scripts to the game. You can put it in any subdirectory. Remember to update this file everytime you edit your scripts.
 
 Lua scripts do not yet reload alongside the Map, so you do have to restart the game to see your changes.
+
+## Further reading
+
+Check out the [MapStation: Creating a Hurt Trigger](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MapStation:-Creating-a-Hurt-Trigger) to learn how to create a custom behavior and attach it to a GameObject in your map.
