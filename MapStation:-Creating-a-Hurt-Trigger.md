@@ -86,7 +86,7 @@ player.GetHit( damage, player.GameObject.GetForward(), "Big")
 UI.StartScreenShake( "Medium", 0.2, false )
 ```
 
-Here, we hit the player, removing `damage` HP and knocking them backwards with the `Big` knockback animation. Then, we shake the screen with `Medium` intensity for 0.2 seconds, using the (UI)[https://github.com/LazyDuchess/BRC-LuaEngine/wiki/UI] library.
+Here, we hit the player, removing `damage` HP and knocking them backwards with the `Big` knockback animation. Then, we shake the screen with `Medium` intensity for 0.2 seconds, using the [UI](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/UI) library.
 
 ***
 
