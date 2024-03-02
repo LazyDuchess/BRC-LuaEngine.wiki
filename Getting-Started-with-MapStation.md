@@ -2,6 +2,8 @@
 
 This guide assumes you already have a MapStation project set up, otherwise, check out the [MapStation Docs](https://github.com/BRCMapStation/Docs/wiki) to learn how to set it up!
 
+It's recommended you also read the [Script Types](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Script-Types) guide to understand what the differences are between `autorun` and `behavior` scripts.
+
 First, open your MapStation project in the Unity Editor and head to `Window -> Package Manager`.
 
 Make sure your MapStation packages are up-to-date, 0.13.0 is the latest version at the time of writing:
