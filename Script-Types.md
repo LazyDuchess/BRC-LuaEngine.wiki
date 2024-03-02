@@ -6,7 +6,7 @@ Autorun scripts are located at `(.luamod file)/autorun` and any subdirectories.
 
 These scripts run as soon as possible, when the game starts.
 
-You can change the execution order of scripts by inserting the `--PRIORITY: (number)` comment anywhere inside of an Autorun script, with lower numbers running first. LuaEngine Autorun scripts have a priority of -100 to make them run first.
+You can change the execution order of scripts by inserting the `--PRIORITY: (number)` comment anywhere inside of an Autorun script, with lower numbers running first.
 
 ### Example
 The following Autorun script forces the player into a BMX as soon as they load into any stage.
