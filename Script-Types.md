@@ -30,7 +30,7 @@ Behavior scripts **MUST** have unique filenames, as [LuaScriptBehavior](https://
 
 These scripts run on initialization in [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components that point to them.
 
-A local variable named `script` is passed to Behavior scripts, holding a reference to the associated [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) component.
+A local variable named `script` is passed to Behavior scripts, holding a reference to the [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) running the script.
 
 ### Example
 The following Behavior script turns any object that it's attached to into a billboard that always faces the camera.
