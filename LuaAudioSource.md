@@ -3,13 +3,13 @@ Represents an AudioSource.
 
 ## Methods
 
-### LuaAudioSource.Play
+### LuaAudioSource.Play()
 Plays the audio playback.
 
-### LuaAudioSource.Stop
+### LuaAudioSource.Stop()
 Stops the audio playback.
 
-### LuaAudioSource.Pause
+### LuaAudioSource.Pause()
 Pauses the audio playback.
 
 ### LuaAudioSource.SetMixerGroup( number mixerGroup )
