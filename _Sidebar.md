@@ -32,5 +32,7 @@
 ## Lua-Defined Libraries
 ### [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles)
 ### [MixerGroups](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MixerGroups)
+### [AudioClipIDs](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/AudioClipIDs)
+### [VoicePriority](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/VoicePriority)
 ## Lua-Defined Classes
 ### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3)
