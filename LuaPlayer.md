@@ -3,6 +3,8 @@ Represents a Player.
 
 ## Fields
 
+### bool LuaPlayer.AllowClimb
+
 ### bool LuaPlayer.UserInputEnabled
 
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaPlayer.OnLandCombo
