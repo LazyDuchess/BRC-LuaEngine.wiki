@@ -26,6 +26,7 @@
 ### [LuaScriptValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptValue)
 ### [LuaScriptStringValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptStringValue)
 ### [LuaScriptNumberValue](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptNumberValue)
+### [LuaPlayableDirector](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayableDirector)
 ## Lua-Defined Libraries
 ### [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles)
 ### [MixerGroups](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MixerGroups)
