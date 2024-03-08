@@ -4,7 +4,7 @@ This library lets you access core game functions and run custom code every tick.
 ## Fields
 
 ### string Core.LuaEngineVersion
-Returns the current version of LuaEngine. eg. `0.3.1`
+Returns the current version of LuaEngine. E.g. `0.3.1`
 
 ### number Core.DeltaTime
 Returns the time elapsed since the last frame was rendered, in seconds. This can be used to make movements frame independent.
