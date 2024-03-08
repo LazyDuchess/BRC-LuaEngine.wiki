@@ -8,3 +8,6 @@ Returns the current controlled player.
 
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject) WorldHandler.CurrentCamera
 Returns the current controlled camera.
+
+### PlacePlayerAt( [LuaPlayer](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaPlayer) player, [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) position, [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) eulerAngles, bool stopAbility = true )
+Places the player at a specified position and rotation. Optionally stops their current ability.
