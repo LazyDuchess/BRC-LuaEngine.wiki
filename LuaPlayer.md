@@ -90,11 +90,11 @@ See [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles) t
 ### LuaPlayer.SwitchToEquippedMoveStyle( bool set, bool doAirTrick, bool doEffect )
 Equips/Unequips the player's MoveStyle.
 
-### LuaPlayer.LandCombo
+### LuaPlayer.LandCombo()
 
-### LuaPlayer.DropCombo
+### LuaPlayer.DropCombo()
 
-### LuaPlayer.AddScoreMultiplier
+### LuaPlayer.AddScoreMultiplier()
 
 ### LuaPlayer.DoTrick( string trickName, int score )
 
