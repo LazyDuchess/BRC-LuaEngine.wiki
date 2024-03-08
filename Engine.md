@@ -3,7 +3,7 @@ This library lets you interact with the Unity Engine.
 
 ## Methods
 
-### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior)[] FindScriptBehaviors( string ScriptFileName, bool includeInactive )
+### [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior)[] Engine.FindScriptBehaviors( string ScriptFileName, bool includeInactive )
 Returns an array of all scripts of a specified filename in the scene.
 
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject)[] Engine.GetGameObjects( bool includeInactive )
