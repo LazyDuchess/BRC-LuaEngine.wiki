@@ -3,6 +3,20 @@ Represents a Player.
 
 ## Fields
 
+### bool LuaPlayer.UserInputEnabled
+
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaPlayer.OnLandCombo
+
+### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler) LuaPlayer.OnDropCombo
+
+### bool LuaPlayer.IsComboing
+
+### number LuaPlayer.ScoreMultiplier
+
+### number LuaPlayer.BaseScore
+
+### bool LuaPlayer.Grounded
+
 ### number LuaPlayer.MoveStyleEquipped
 Returns the player's equipped MoveStyle, even if they're on foot.
 
@@ -40,6 +54,9 @@ Maximum boost charge this player can have.
 
 ## Methods
 
+### LuaPlayer.ForceUnground( bool resetVisual )
+Forces the player off the ground.
+
 ### LuaPlayer.AddBoostCharge( number amount )
 Gives the player boost charge.
 
@@ -62,6 +79,9 @@ Possible values for knockBackType are as follows:
 * "Fall"
 * "None"
 
+### LuaPlayer.ChangeHP( number hp )
+Damages the player.
+
 ### LuaPlayer.SetCurrentMoveStyleEquipped( number moveStyle )
 Changes the player's currently equipped MoveStyle.
 
@@ -69,3 +89,14 @@ See [MoveStyles](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/MoveStyles) t
 
 ### LuaPlayer.SwitchToEquippedMoveStyle( bool set, bool doAirTrick, bool doEffect )
 Equips/Unequips the player's MoveStyle.
+
+### LuaPlayer.LandCombo
+
+### LuaPlayer.DropCombo
+
+### LuaPlayer.AddScoreMultiplier
+
+### LuaPlayer.DoTrick( string trickName, int score )
+
+### LuaPlayer.PlayVoice( number audioClipID, number voicePriority, bool fromPlayer = true )
+See [AudioClipIDs](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/AudioClipIDs) for `audioClipID` and [VoicePriority](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/VoicePriority) for `voicePriority`.
