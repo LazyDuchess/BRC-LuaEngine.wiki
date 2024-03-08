@@ -26,5 +26,5 @@ Fades the screen into black in `durationIn` seconds, stays black for `durationSt
 ### UI.ShowNotification( string text )
 Shows a notification the player has to press A to close.
 
-### UI.ResetCamera
+### UI.ResetCamera()
 Resets the game camera transform.
