@@ -12,6 +12,7 @@
 ### [WorldHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/WorldHandler)
 ### [UI](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/UI)
 ### [SequenceHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/SequenceHandler)
+### [AlarmManager](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/AlarmManager)
 ## Classes
 ### [LuaEventHandler](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaEventHandler)
 ### [LuaGameObject](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaGameObject)
