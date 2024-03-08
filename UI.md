@@ -21,4 +21,10 @@ Possible values for `screenShakeType` are as follows:
 * "UltraLight"
 
 ### UI.FadeInAndOut( number durationIn, number durationStay, number durationOut )
-Fades the screen into black in `durationIn` seconds, stays black for `durationStay` seconds then fades out in `durationOut` sceonds.
+Fades the screen into black in `durationIn` seconds, stays black for `durationStay` seconds then fades out in `durationOut` seconds.
+
+### UI.ShowNotification( string text )
+Shows a notification the player has to press A to close.
+
+### UI.ResetCamera()
+Resets the game camera transform.
