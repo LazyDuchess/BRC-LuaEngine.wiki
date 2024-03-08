@@ -1,5 +1,5 @@
 # MixerGroups
-This library holds the `number` for each Audio Mixer Group. Defined in `luaengine.luamod/autorun/luaengine.MixerGroups.lua`
+This library holds the `number` for each Audio Mixer Group. Defined in `lua/autorun/luaengine.MixerGroups.lua`
 
 ## Fields
 
