@@ -19,3 +19,6 @@ Possible values for `screenShakeType` are as follows:
 * "ExtraLight"
 * "JustABitLighter"
 * "UltraLight"
+
+### UI.FadeInAndOut( number durationIn, number durationStay, number durationOut )
+Fades the screen into black in `durationIn` seconds, stays black for `durationStay` seconds then fades out in `durationOut` sceonds.
