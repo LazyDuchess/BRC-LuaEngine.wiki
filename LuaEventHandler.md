@@ -11,6 +11,3 @@ Removes a callback from the event by its GUID.
 
 ### LuaEventHandler.Clear()
 Removes all callbacks.
-
-### LuaEventHandler.Invoke( args )
-Runs all callbacks.
