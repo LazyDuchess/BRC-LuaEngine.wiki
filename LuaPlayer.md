@@ -102,3 +102,9 @@ Equips/Unequips the player's MoveStyle.
 
 ### LuaPlayer.PlayVoice( number audioClipID, number voicePriority, bool fromPlayer = true )
 See [AudioClipIDs](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/AudioClipIDs) for `audioClipID` and [VoicePriority](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/VoicePriority) for `voicePriority`.
+
+> [!NOTE]
+> The stuff below is not available on the latest stable release and is currently on the develop branch.
+
+### LuaPlayer.RegainAirMobility()
+Restores the player's ability to air dash and boost in the air.
