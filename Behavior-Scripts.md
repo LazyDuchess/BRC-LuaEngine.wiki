@@ -1,4 +1,4 @@
-## Behavior Scripts
+# Behavior Scripts
 Behavior scripts are located at `lua/behavior` and any subdirectories.
 
 Behavior scripts **MUST** have unique filenames, as [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) components refer to them by their filename. A good way to achieve this is by prefixing your script names with your username and/or plugin name, e.g. `luaengine.Billboard.lua`
@@ -7,7 +7,7 @@ These scripts run on initialization in [LuaScriptBehavior](https://github.com/La
 
 A local variable named `script` is passed to Behavior scripts, holding a reference to the [LuaScriptBehavior](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/LuaScriptBehavior) running the script.
 
-### Example
+## Example
 The following Behavior script turns any object that it's attached to into a billboard that always faces the camera.
 ```lua
 -- Store the GameObject we're attached to in a variable.
