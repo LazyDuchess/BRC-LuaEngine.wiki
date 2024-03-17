@@ -1,7 +1,6 @@
 [Home](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Home)
 ## General
 ### [Getting Started](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Getting-Started)
-### [Script Types](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Script-Types)
 ## Script Types
 ### [Autorun Scripts](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Autorun-Scripts)
 ### [Behavior Scripts](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Behavior-Scripts)
