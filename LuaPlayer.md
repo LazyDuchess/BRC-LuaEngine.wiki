@@ -54,6 +54,12 @@ Current boost charge this player has.
 ### number LuaPlayer.MaxBoostCharge
 Maximum boost charge this player can have.
 
+> [!NOTE]
+> The stuff below is not available on the latest stable release and is currently on the develop branch.
+
+### [Vector3](https://github.com/LazyDuchess/BRC-LuaEngine/wiki/Vector3) LuaPlayer.Velocity
+The player's velocity.
+
 ## Methods
 
 ### LuaPlayer.ForceUnground( bool resetVisual )
