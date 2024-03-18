@@ -38,7 +38,7 @@ Constructs a new Vector3 with the given components.
 ### static Vector3 Vector3.Multiply( Vector3 vec, number scalar )
 Multiplies a Vector3 by the given number and returns the result.
 
-### static Vector3 Vector3.Multiply( Vector3 vec, number divisor )
+### static Vector3 Vector3.Divide( Vector3 vec, number divisor )
 Divides a Vector3 by the given number and returns the result.
 
 ### static Vector3 Vector3.Add( Vector3 v1, Vector3 v2 )
