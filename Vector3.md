@@ -47,14 +47,14 @@ Adds two Vector3's together and returns the result.
 ### static Vector3 Vector3.Subtract( Vector3 v1, Vector3 v2 )
 Subtracts v2 from v1 and returns the result.
 
-### static Vector3 Vector3.Length( Vector3 vec )
-Returns the magnitude for vec.
-
 ### static Vector3 Vector3.Normalize( Vector3 vec )
 Returns vec normalized.
 
-### static Vector3 Vector3.Distance( Vector3 v1, Vector3 v2 )
+### static number Vector3.Length( Vector3 vec )
+Returns the magnitude for vec.
+
+### static number Vector3.Distance( Vector3 v1, Vector3 v2 )
 Returns the distance between two vectors.
 
-### static Vector3 Vector3.Dot( Vector3 v1, Vector3 v2 )
+### static number Vector3.Dot( Vector3 v1, Vector3 v2 )
 Returns the dot product of two vectors.
