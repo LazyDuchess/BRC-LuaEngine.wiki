@@ -87,7 +87,7 @@ Whenever you build a custom map, the Lua scripts contained within this folder wi
 
 Building Thunderstore packages via `BRC MapStation -> Package for Thunderstore` will also automatically add a dependency to LuaEngine.
 
-Lua scripts do not yet reload alongside the Map, so you do have to restart the game to see your changes.
+To iterate Lua scripts press F5 in-game in development maps, which will reload the map + all Lua scripts.
 
 ## Further reading
 
